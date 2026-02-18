@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mooresvilletreeservices.com/sitemap.xml
